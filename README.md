@@ -60,8 +60,9 @@ Power BI dashboard tracking revenue, growth, and operational KPIs
 ---
 
 ## 📫 Let’s Connect
-- 💼 LinkedIn: [Your LinkedIn URL]  
-- 📧 Email: [your.email@example.com]
+- 💼 LinkedIn: [www.linkedin.com/in/shubham-chavan-b428903a4]
+  
+- 📧 Email: [shubhamchavan24by7@gmailcom.com]
 
 ---
 
